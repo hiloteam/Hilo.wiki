@@ -40,4 +40,8 @@ etc:
 ```
 
 
+More details: [AngularJS Git Commit Message Conventions](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit#https://github.com/hiloteam/Hilo/wiki/Commit-Message-Conventions/_edit#)
 
+There is also git tools —— commitizen：
+
+[commitizen](https://github.com/commitizen/cz-cli)
