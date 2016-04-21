@@ -12,3 +12,5 @@ Hilo is a Cross-end HTML5 Game development solution developed by Alibaba Group. 
 ### Article
 
 + [Hilo技术全景分析](https://github.com/hiloteam/Hilo/wiki/Hilo%E6%8A%80%E6%9C%AF%E5%85%A8%E6%99%AF%E5%88%86%E6%9E%90)
+
++ [看Hilo如何描绘HTML5互动世界——补间动画](https://github.com/hiloteam/Hilo/wiki/%E7%9C%8BHilo%E5%A6%82%E4%BD%95%E6%8F%8F%E7%BB%98HTML5%E4%BA%92%E5%8A%A8%E4%B8%96%E7%95%8C%E2%80%94%E2%80%94%E8%A1%A5%E9%97%B4%E5%8A%A8%E7%94%BB)
