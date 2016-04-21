@@ -159,7 +159,7 @@ CSS3的过渡（transition）接口简单，在做一些简单的动画时比较
 ![tween](http://img3.tbcdn.cn/L1/461/1/3ec2f01a8f244d1c74f5c280f686ea976f228f71)
 
 
-![tween3](http://gw.alicdn.com/mt/LB1Cu0OMFXXXXXTXFXXXXXXXXXX-690-354.gif) （大图）
+![tween3](http://gw.alicdn.com/mt/LB1Cu0OMFXXXXXTXFXXXXXXXXXX-690-354.gif) （大图，建议打开demo3直接观看）
 
 ### 可被补间动画描述的属性
 
