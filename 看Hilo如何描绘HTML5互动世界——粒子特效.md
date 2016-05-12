@@ -1,6 +1,6 @@
 ![粒子](http://gtms03.alicdn.com/tps/i3/TB1Dx3rJFXXXXaIXVXXDnod2XXX-398-354.gif)
 
-在上文中[看Hilo如何描绘HTML5互动世界——补间动画](http://www.atatech.org/articles/52590?commentId=88001&msgid=775079#comment-88001)中我们描述了特效的前半部分——缓动，后半段的撞击破碎效果可以使用今天提到的粒子效果来实现。
+在上文中[看Hilo如何描绘HTML5互动世界——补间动画](https://github.com/hiloteam/Hilo/wiki/%E7%9C%8BHilo%E5%A6%82%E4%BD%95%E6%8F%8F%E7%BB%98HTML5%E4%BA%92%E5%8A%A8%E4%B8%96%E7%95%8C%E2%80%94%E2%80%94%E8%A1%A5%E9%97%B4%E5%8A%A8%E7%94%BB)中我们描述了特效的前半部分——缓动，后半段的撞击破碎效果可以使用今天提到的粒子效果来实现。
 
 粒子系统可以看成是多个粒子渲染单元的规则或不规则运动的集合，因此在组成上也就分为两个部分——粒子单元和运动集合。
 
