@@ -11,4 +11,6 @@
 | mask               | yes                                     | yes       | no    | no        |
 | align              | yes                                     | no        | no    | no        |
 | clipChildren       | no                                      | yes       | no    | no        |
-| background         | CSS颜色值,canvas的gradient或pattern填充  | CSS颜色值  | no    | CSS颜色值 |
+| blendMode          | yes                                     | no        | no    | no        |
+| background         | CSS颜色值,canvas的gradient或pattern填充 | CSS颜色值 | no    | CSS颜色值 |
+
