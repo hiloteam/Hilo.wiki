@@ -9,7 +9,7 @@
 | alpha              | yes                                     | yes       | yes   | yes       |
 | visible            | yes                                     | yes       | yes   | yes       |
 | mask               | yes                                     | yes       | no    | no        |
-| align              | yes                                     | no        | no    | no        |
+| align              | yes                                     | no        | yes    | no        |
 | clipChildren       | no                                      | yes       | no    | no        |
 | blendMode          | yes                                     | no        | no    | no        |
 | background         | CSS颜色值,canvas的gradient或pattern填充 | CSS颜色值 | no    | CSS颜色值 |
